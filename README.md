@@ -1,157 +1,160 @@
 # Lebogang Sebela
 
-### Final-Year Diploma in Information Technology Student | Software Developer
+### Diploma in Information Technology Graduate | Aspiring Software Developer
 
-🎓 **Diploma in Information Technology — Vaal University of Technology (VUT)**
-💻 **Java | Python | JavaScript | PHP | MySQL | Oracle SQL & PL/SQL**
-📍 South Africa
+**Diploma in Information Technology | Vaal University of Technology (VUT)**
 
----
+All academic requirements completed. Graduation ceremony expected in mid-March 2027.
 
-## 👨‍💻 About Me
+**Java | JavaScript | PHP | SQL | PL/SQL | MySQL | Oracle Database | Spring Boot**
 
-I am a **Final-Year Diploma in Information Technology student at Vaal University of Technology (VUT)** with a strong interest in software development, database engineering, web development, and artificial intelligence.
+**Location:** South Africa
 
-I enjoy building practical software solutions that combine **clean code, database design, problem-solving, transaction management, and user-focused functionality**.
-
-My current focus is developing my skills in **Java, Spring Boot, Python, JavaScript, MySQL, Oracle Database, PL/SQL, REST APIs, and application development**, while building portfolio projects that demonstrate real-world software engineering and database management principles.
-
-I am continuously learning and improving my skills through academic projects, personal projects, and hands-on development.
+**Portfolio:** [View My Portfolio](https://lebogang-s.github.io/portfolio/)
 
 ---
 
-## 🚀 Technical Skills
+## About Me
+
+I am a Diploma in Information Technology graduate from Vaal University of Technology (VUT), with a strong interest in software development, database engineering and web development.
+
+I enjoy building practical software solutions that combine clean code, database design, problem-solving, transaction management and user-focused functionality.
+
+My development interests include Java, Spring Boot, JavaScript, MySQL, Oracle Database, PL/SQL, REST APIs and application development.
+
+I continue to improve my technical skills through personal projects and hands-on development, focusing on building reliable and maintainable software solutions.
+
+---
+
+## Technical Skills
 
 ### Front-End Development
 
-* **HTML5**
-* **CSS3**
-* **JavaScript (ES6+)**
-* **Responsive Web Design**
-* **Bootstrap**
-* **Tailwind CSS**
-* **DOM Manipulation**
-* **LocalStorage**
-* **EmailJS**
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- Responsive Web Design
+- Bootstrap
+- Tailwind CSS
+- DOM Manipulation
+- LocalStorage
+- EmailJS
 
 ### Back-End Development
 
-* **Java**
-* **Spring Boot**
-* **PHP**
-* **Python**
-* **REST API Development**
-* **JDBC**
-* **Authentication & Authorization**
-* **CRUD Applications**
-* **MVC Architecture**
+- Java
+- Spring Boot
+- PHP
+- REST API Development
+- JDBC
+- Authentication and Authorization
+- CRUD Applications
+- MVC Architecture
 
 ### Programming Languages
 
-* **Java**
-* **Python**
-* **JavaScript**
-* **PHP**
-* **SQL**
-* **HTML/CSS**
+- Java
+- JavaScript
+- PHP
+- SQL
+- PL/SQL
+- HTML and CSS
 
-### Databases & Database Engineering
+### Databases and Database Engineering
 
-* **Oracle Database 21c**
-* **Oracle SQL**
-* **PL/SQL**
-* **MySQL**
-* **SQLite**
-* **Relational Database Design**
-* **Entity Relationship Diagrams (ERDs)**
-* **Database Modelling**
-* **Primary & Foreign Keys**
-* **Constraints & Referential Integrity**
-* **Database Normalisation**
-* **Stored Procedures & Functions**
-* **Packages & Triggers**
-* **Views & Indexes**
-* **Transactions & Rollback**
-* **Database Auditing**
-* **SQL Joins & Common Table Expressions**
-* **Analytic Functions**
-* **Database Testing & Reporting**
+- Oracle Database 21c
+- Oracle SQL
+- PL/SQL
+- MySQL
+- SQLite
+- Relational Database Design
+- Entity Relationship Diagrams (ERDs)
+- Database Modelling
+- Primary and Foreign Keys
+- Constraints and Referential Integrity
+- Database Normalisation
+- Stored Procedures and Functions
+- Packages and Triggers
+- Views and Indexes
+- Transactions and Rollback
+- Database Auditing
+- SQL Joins and Common Table Expressions
+- Analytic Functions
+- Database Testing and Reporting
 
 ---
 
-## ☕ Java Development
+## Java Development
 
-I have a particular interest in **Java application development** and use Java to build structured, database-driven applications.
+I have a particular interest in Java application development and use Java to build structured, database-driven applications.
 
 My experience and areas of development include:
 
-* Object-Oriented Programming (OOP)
-* Collections Framework
-* Exception Handling
-* Interfaces & Inheritance
-* Encapsulation & Polymorphism
-* JDBC
-* PreparedStatement & ResultSet
-* DAO Pattern
-* Service Layer Architecture
-* Input Validation
-* Custom Exceptions
-* Password Hashing
-* Unit Testing
-* Maven
-* JUnit 5
-* Mockito
-* Git & GitHub
+- Object-Oriented Programming (OOP)
+- Collections Framework
+- Exception Handling
+- Interfaces and Inheritance
+- Encapsulation and Polymorphism
+- JDBC
+- PreparedStatement and ResultSet
+- DAO Pattern
+- Service Layer Architecture
+- Input Validation
+- Custom Exceptions
+- Password Hashing
+- Unit Testing
+- Maven
+- JUnit 5
+- Mockito
+- Git and GitHub
 
 ---
 
-## 🗄️ Oracle Database & PL/SQL Development
+## Oracle Database and PL/SQL Development
 
-I am developing practical database engineering skills using **Oracle Database 21c, Oracle SQL, and PL/SQL**, with a focus on relational database design, business rules, financial transactions, data integrity, and database automation.
+I am developing practical database engineering skills using Oracle Database 21c, Oracle SQL and PL/SQL, with a focus on relational database design, business rules, financial transactions, data integrity and database automation.
 
 My database development interests include:
 
-* Relational database architecture
-* Entity Relationship Diagrams (ERDs)
-* Database schema design
-* Primary keys, foreign keys, and constraints
-* SQL queries, joins, and subqueries
-* PL/SQL procedures and functions
-* Packages and database triggers
-* Transaction management and rollback
-* Data validation and integrity
-* Automated audit logging
-* Fraud monitoring and reporting
-* Database testing and debugging
-* Common table expressions and analytic functions
+- Relational Database Architecture
+- Entity Relationship Diagrams (ERDs)
+- Database Schema Design
+- Primary Keys, Foreign Keys and Constraints
+- SQL Queries, Joins and Subqueries
+- PL/SQL Procedures and Functions
+- Packages and Database Triggers
+- Transaction Management and Rollback
+- Data Validation and Integrity
+- Automated Audit Logging
+- Fraud Monitoring and Reporting
+- Database Testing and Debugging
+- Common Table Expressions and Analytic Functions
 
-### 🏦 Current Database Project
+### Current Database Project
 
-**OracleBank — Banking & Financial Transaction Management System**
+**OracleBank: Banking and Financial Transaction Management System**
 
-OracleBank is a relational database project built with **Oracle Database 21c and PL/SQL**. It demonstrates how database technologies can support core banking operations, including customer management, bank accounts, financial transactions, loan processing, fraud monitoring, audit logging, transaction reversals, and management reporting.
-
-The project focuses on database design, data integrity, transaction control, reusable PL/SQL programs, automated auditing, and testing.
+OracleBank is a relational database project built with Oracle Database 21c and PL/SQL. It demonstrates how database technologies can support core banking operations, including customer management, bank accounts, financial transactions, loan processing, fraud monitoring, audit logging, transaction reversals and management reporting.
 
 **Key Features:**
 
-* Customer and bank account management
-* Cheque, savings, and business accounts
-* Deposits, withdrawals, and transfers
-* Transaction references and status tracking
-* Account balance validation
-* Loan applications, approvals, and repayments
-* Outstanding loan balance tracking
-* High-value transaction detection
-* Rapid repeated transaction detection
-* Fraud alert management
-* Account balance and status auditing
-* Transaction reversal processing
-* Customer account summaries
-* Account statements and loan portfolio reports
-* Monthly transaction reports
-* Database integrity and business rule validation
-* SQL test scripts for banking operations and PL/SQL components
+- Customer and bank account management
+- Cheque, savings and business accounts
+- Deposits, withdrawals and transfers
+- Transaction references and status tracking
+- Account balance validation
+- Loan applications, approvals and repayments
+- Outstanding loan balance tracking
+- High-value transaction detection
+- Rapid repeated transaction detection
+- Fraud alert management
+- Account balance and status auditing
+- Transaction reversal processing
+- Customer account summaries
+- Account statements and loan portfolio reports
+- Monthly transaction reports
+- Database integrity and business rule validation
+- SQL test scripts for banking operations and PL/SQL components
 
 **Technologies:**
 
@@ -159,67 +162,30 @@ The project focuses on database design, data integrity, transaction control, reu
 
 **Database Components:**
 
-* **Tables:** CUSTOMERS, ACCOUNTS, TRANSACTIONS, LOANS, LOAN_REPAYMENTS, FRAUD_ALERTS, AUDIT_LOGS, TRANSACTION_REVERSALS
-* **Packages:** BANKING_PKG, LOAN_MANAGEMENT_PKG, BANKING_REPORTS_PKG
-* **Procedures:** Fraud detection, fraud alert management, and transaction reversals
-* **Triggers:** Account auditing, transaction integrity, and account status protection
-* **Reporting:** SQL joins, aggregations, common table expressions, and analytic functions
-* **Testing:** Banking operations, loan processing, fraud monitoring, auditing, and transaction integrity
+- Tables: CUSTOMERS, ACCOUNTS, TRANSACTIONS, LOANS, LOAN_REPAYMENTS, FRAUD_ALERTS, AUDIT_LOGS and TRANSACTION_REVERSALS
+- Packages: BANKING_PKG, LOAN_MANAGEMENT_PKG and BANKING_REPORTS_PKG
+- Procedures for fraud detection, fraud alert management and transaction reversals
+- Triggers for account auditing, transaction integrity and account status protection
+- Reporting using SQL joins, aggregations, common table expressions and analytic functions
+- Testing of banking operations, loan processing, fraud monitoring, auditing and transaction integrity
 
 The project uses fictional demonstration records and is intended for educational and portfolio purposes, rather than production banking.
 
 ---
 
-## 🤖 Python & Artificial Intelligence
+## Web Development Projects
 
-I am developing my skills in **Python and Artificial Intelligence**, with a focus on applying AI to practical business problems.
+### LuxeStay: Hotel Management Website
 
-Areas of interest include:
-
-* Python
-* Data Cleaning & Analysis
-* Machine Learning
-* Predictive Modelling
-* AI-Powered Applications
-* Time-Series Prediction
-* SQLite
-* Streamlit
-* Data Visualisation
-
-### Current AI Project
-
-**SmartFuel AI — AI-Powered Sales Demand Prediction & Intelligent Stock Management System**
-
-An AI-based solution designed for a filling station and convenience store environment to assist with sales forecasting, stock management, data analysis, and business decision-making.
-
-**Key Areas:**
-
-* Sales demand prediction
-* Intelligent stock management
-* Data cleaning and analysis
-* Predictive modelling
-* Interactive dashboards
-* Business reporting
-
-**Technologies:**
-
-`Python` `Machine Learning` `SQLite` `Streamlit` `Data Analysis`
-
----
-
-## 🌐 Web Development Projects
-
-### 🏨 LuxeStay — Hotel Management Website
-
-A responsive hotel website focused on accommodation, services, bookings, and a professional hospitality experience.
+A responsive hotel website focused on accommodation, services, bookings and a professional hospitality experience.
 
 **Technologies:**
 
 `HTML` `CSS` `JavaScript` `PHP` `MySQL`
 
-### 💇 StyleBook — Salon Appointment System
+### StyleBook: Salon Appointment System
 
-A salon appointment management application that allows customers to select services, stylists, dates, and available appointment times. The project incorporates booking management and customer email notifications.
+A salon appointment management application that allows customers to select services, stylists, dates and available appointment times. The project incorporates booking management and customer email notifications.
 
 **Technologies:**
 
@@ -227,7 +193,7 @@ A salon appointment management application that allows customers to select servi
 
 ---
 
-## 📚 Java Application Development
+## Java Application Development
 
 ### Library Management System
 
@@ -235,16 +201,16 @@ A terminal-based Java application designed to demonstrate structured Java develo
 
 **Key Features:**
 
-* User authentication
-* Admin and standard-user roles
-* Book management
-* Loan management
-* Database persistence
-* Input validation
-* Custom exceptions
-* DAO and service-layer architecture
-* Password hashing
-* Unit testing
+- User authentication
+- Admin and standard-user roles
+- Book management
+- Loan management
+- Database persistence
+- Input validation
+- Custom exceptions
+- DAO and service-layer architecture
+- Password hashing
+- Unit testing
 
 **Technologies:**
 
@@ -252,164 +218,165 @@ A terminal-based Java application designed to demonstrate structured Java develo
 
 ---
 
-## 🏗️ Software Engineering
+## Software Engineering
 
 I am developing practical knowledge of:
 
-* **Object-Oriented Programming**
-* **SOLID Principles**
-* **MVC Architecture**
-* **DAO Pattern**
-* **Service Layer Architecture**
-* **Repository Pattern**
-* **Dependency Injection**
-* **Clean Code**
-* **REST API Design**
-* **Layered Architecture**
-* **Database-Driven Applications**
-* **Authentication & Authorization**
-* **Transaction Management**
-* **Database Integrity**
+- Object-Oriented Programming
+- SOLID Principles
+- MVC Architecture
+- DAO Pattern
+- Service Layer Architecture
+- Repository Pattern
+- Dependency Injection
+- Clean Code
+- REST API Design
+- Layered Architecture
+- Database-Driven Applications
+- Authentication and Authorization
+- Transaction Management
+- Database Integrity
 
 ---
 
-## 🧪 Testing & Quality Assurance
+## Testing and Quality Assurance
 
 I am building experience with:
 
-* **JUnit 5**
-* **Mockito**
-* **Unit Testing**
-* **Integration Testing**
-* **API Testing**
-* **SQL Testing**
-* **PL/SQL Testing**
-* **Test-Driven Development Principles**
-* **Input Validation**
-* **Error Handling**
-* **Transaction Integrity Testing**
+- JUnit 5
+- Mockito
+- Unit Testing
+- Integration Testing
+- API Testing
+- SQL Testing
+- PL/SQL Testing
+- Test-Driven Development Principles
+- Input Validation
+- Error Handling
+- Transaction Integrity Testing
 
 ---
 
-## 🔐 Security
+## Security
 
 My projects incorporate practical implementation and learning around:
 
-* Password hashing
-* Authentication
-* Role-Based Access Control (RBAC)
-* Input validation
-* Prepared SQL statements
-* Secure database access
-* JWT authentication
-* API security fundamentals
-* Database constraints and data integrity
-* Transaction validation
-* Audit logging
+- Password Hashing
+- Authentication
+- Role-Based Access Control (RBAC)
+- Input Validation
+- Prepared SQL Statements
+- Secure Database Access
+- JWT Authentication
+- API Security Fundamentals
+- Database Constraints and Data Integrity
+- Transaction Validation
+- Audit Logging
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools and Technologies
 
-* **NetBeans**
-* **Visual Studio Code**
-* **IntelliJ IDEA**
-* **Oracle SQL Developer**
-* **Oracle Database 21c**
-* **MySQL**
-* **XAMPP**
-* **Git**
-* **GitHub**
-* **Maven**
-* **JUnit 5**
-* **Mockito**
-* **Swagger / OpenAPI**
-* **Streamlit**
-* **draw.io**
+- NetBeans
+- Visual Studio Code
+- IntelliJ IDEA
+- Oracle SQL Developer
+- Oracle Database 21c
+- MySQL
+- XAMPP
+- Git
+- GitHub
+- Maven
+- JUnit 5
+- Mockito
+- Swagger / OpenAPI
+- draw.io
 
 ---
 
-## 📚 Education
+## Education
 
 ### Vaal University of Technology (VUT)
 
 **Diploma in Information Technology**
 
-**Status:** Final Year
+All academic requirements completed. Graduation ceremony expected in mid-March 2027.
 
-Key areas of study and development:
+Key Areas of Study:
 
-* Software Development
-* Web Development
-* Business Analysis
-* Database Systems
-* Programming
-* Information Systems
-* Systems Software
-* Artificial Intelligence
-* Software Engineering
+- Software Development
+- Web Development
+- Business Analysis
+- Database Systems
+- Programming
+- Information Systems
+- Systems Software
+- Software Engineering
 
----
+### National Senior Certificate
 
-## 📈 Currently Learning
-
-I am currently focusing on improving my skills in:
-
-* **Advanced Java**
-* **Spring Boot**
-* **REST API Development**
-* **Software Architecture**
-* **Oracle SQL & PL/SQL**
-* **Database Design & Optimisation**
-* **Python & Artificial Intelligence**
-* **Machine Learning**
-* **Full-Stack Development**
-* **Testing & Code Quality**
-* **Git & GitHub**
-* **Cloud & Deployment Fundamentals**
+Completed in 2022.
 
 ---
 
-## 🎯 Career Goal
+## Currently Learning
 
-My goal is to become a **professional Software Developer** and continue developing strong skills in backend development, full-stack applications, database engineering, and artificial intelligence.
+I am continuing to improve my skills in:
 
-I am particularly interested in opportunities where I can learn from experienced developers, contribute to real-world software projects, and grow into a strong software engineer.
-
----
-
-## 📂 Featured Projects
-
-| Project                      | Technologies                                  | Focus                                     |
-| ---------------------------- | --------------------------------------------- | ----------------------------------------- |
-| 🏦 OracleBank                | Oracle Database 21c, SQL, PL/SQL              | Banking Database & Financial Transactions |
-| 📚 Library Management System | Java, JDBC, MySQL, Maven                      | OOP & Backend Development                 |
-| 🤖 SmartFuel AI              | Python, AI, Streamlit                         | Artificial Intelligence                   |
-| 🏨 LuxeStay                  | PHP, JavaScript, MySQL                        | Web Development                           |
-| 💇 StyleBook                 | JavaScript, Java, Spring Boot, MySQL, EmailJS | Full-Stack Development                    |
+- Advanced Java
+- Spring Boot
+- REST API Development
+- Software Architecture
+- Oracle SQL and PL/SQL
+- Database Design and Optimisation
+- Full-Stack Development
+- Testing and Code Quality
+- Git and GitHub
+- Cloud and Deployment Fundamentals
 
 ---
 
-## 🤝 Let's Connect
+## Career Goal
+
+My goal is to become a professional Software Developer and continue developing strong skills in backend development, full-stack applications and database engineering.
+
+I am particularly interested in opportunities where I can learn from experienced developers, contribute to real-world software projects and grow into a strong software engineer.
+
+---
+
+## Featured Projects
+
+| Project | Technologies | Focus |
+|---|---|---|
+| [OracleBank](https://github.com/Lebogang-S/OracleBank) | Oracle Database 21c, SQL, PL/SQL | Banking Database and Financial Transactions |
+| [Library Management System](https://github.com/Lebogang-S/java-mysql-library-management-system) | Java, JDBC, MySQL, Maven | OOP and Backend Development |
+| LuxeStay | PHP, JavaScript, MySQL | Web Development |
+| StyleBook | JavaScript, Java, Spring Boot, MySQL | Full-Stack Development |
+| [Personal Portfolio](https://lebogang-s.github.io/portfolio/) | HTML, CSS, JavaScript | Personal Website and Project Showcase |
+
+---
+
+## Let's Connect
 
 I am open to:
 
-* Graduate opportunities
-* Junior Software Developer positions
-* Software Development internships
-* Backend and Full-Stack Development opportunities
-* Database Development opportunities
-* Collaboration on interesting projects
-* Open-source projects
-* Learning opportunities
+- Graduate Opportunities
+- Junior Software Developer Positions
+- Software Development Internships
+- Backend and Full-Stack Development Opportunities
+- Database Development Opportunities
+- Collaboration on Interesting Projects
+- Open-Source Projects
+- Learning Opportunities
 
-📍 **South Africa**
+**Portfolio:** [lebogang-s.github.io/portfolio](https://lebogang-s.github.io/portfolio/)
 
-💼 **LinkedIn:** Coming Soon
-🐙 **GitHub:** [Lebogang-S](https://github.com/Lebogang-S)
+**GitHub:** [github.com/Lebogang-S](https://github.com/Lebogang-S)
+
+**Location:** South Africa
 
 ---
 
-### 💡 "Build. Learn. Improve. Repeat."
+**Build. Learn. Improve. Repeat.**
 
-Thanks for visiting my GitHub profile! 🚀
+Thank you for visiting my GitHub profile.
